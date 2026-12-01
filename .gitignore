@@ -1,4 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+instance/
+reports/*.csv
+reports/*.jsonl
+processed/
+failed/
+logs/*.log
 .DS_Store
 Thumbs.db
-node_modules/
-.env
+!.gitkeep

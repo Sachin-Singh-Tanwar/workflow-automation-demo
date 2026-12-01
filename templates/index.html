@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workflow Automation Demo</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <p class="eyebrow">Portfolio Demo • Keyless Local Automation</p>
+      <h1>Workflow Automation Demo</h1>
+      <p class="sub">File-drop automation: worker watches <code>inbox/</code>, auto-processes requests, writes reports, and logs outcomes. Dashboard updates from generated outputs.</p>
+    </header>
+    <section class="stats" id="stats"></section>
+    <section class="grid">
+      <div class="card">
+        <div class="head"><h2>How to test</h2><span class="muted">Real automation flow</span></div>
+        <ol class="steps">
+          <li>Run <code>python worker.py</code></li>
+          <li>Run <code>python app.py</code></li>
+          <li>Drop a <code>.txt</code> or <code>.json</code> file into <code>inbox/</code></li>
+          <li>Worker auto-creates processed output + CSV/JSONL + logs</li>
+        </ol>
+        <div class="sample"><div class="muted">Sample inbox file content</div><pre>Hi, we need a scraper for public product prices. Please deliver CSV and a simple dashboard. Budget is $600 and we need it this week.</pre></div>
+      </div>
+      <div class="card">
+        <div class="head"><h2>Worker Logs</h2><span class="muted">Latest activity</span></div>
+        <pre id="logs" class="logs"></pre>
+      </div>
+    </section>
+    <section class="card" style="margin-top:16px;">
+      <div class="head"><h2>Processed Results</h2><span class="muted">Auto-processed records</span></div>
+      <div class="table-wrap"><table><thead><tr><th>Time</th><th>Source</th><th>Category</th><th>Priority</th><th>Summary</th><th>Tags</th></tr></thead><tbody id="tbody"></tbody></table></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
